@@ -45,6 +45,7 @@ For each entry below, capture in your finding citation, when possible:
   - Art. 11 — sensitive personal data and its specific legal bases
   - Art. 14 — children and adolescents
   - Art. 18 — data subject rights (`titular`)
+  - Art. 19 — confirmation of processing and access: formats and deadlines
   - Art. 20 — automated decisions and review
   - Arts. 33–36 — international transfers
   - Art. 37 — records of processing operations by controlador and operador
@@ -97,10 +98,10 @@ For each entry below, capture in your finding citation, when possible:
 - **Official title**: Resolução CD/ANPD nº 19, de 23 de agosto de 2024 — Regulamento de Transferência Internacional de Dados e cláusulas-padrão contratuais.
 - **Official URL**: https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024
 - **Fallback / index URL**: https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd
-- **Covers**: Legal mechanisms for international transfers, adequacy, standard contractual clauses, specific guarantees, and exceptions under LGPD Arts. 33–36.
+- **Covers**: What is and is not an international transfer (Arts. 5–6, including `coleta internacional`), legal mechanisms for international transfers, adequacy, standard contractual clauses, specific guarantees, and exceptions under LGPD Arts. 33–36.
 - **When to consult**: Reviewing cloud providers, analytics, support tools, subprocessors, or any operational access from outside Brazil.
 - **Transition note**: The 12-month grace period expired **August 23, 2025** — SCCs (cláusulas-padrão contratuais, Art. 33, II, b) are now required for transfers **that rely on this specific mechanism**. Organizations using Art. 33, II, b as their transfer basis and that have not yet implemented Resolução nº 19/2024 SCCs are operating out of compliance. This note does **not** apply to transfers covered by other mechanisms: adequacy decisions (Art. 33, I — e.g., transfers to the EU under Resolução nº 32/2026), other specific guarantees, legal exceptions, or any other applicable basis under Arts. 33–36.
-- **Do not assume**: That GDPR adequacy decisions or SCCs automatically satisfy LGPD.
+- **Do not assume**: That GDPR adequacy decisions or SCCs automatically satisfy LGPD, or that direct collection from the `titular` by an agent located abroad is an international transfer (Art. 6).
 
 ---
 
@@ -155,7 +156,7 @@ For each entry below, capture in your finding citation, when possible:
 - **Official title**: Resolução CD/ANPD nº 2, de 27 de janeiro de 2022 — Regulamento de aplicação da LGPD para agentes de tratamento de pequeno porte.
 - **Official URL**: https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022
 - **ANPD index URL**: https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd
-- **Covers**: Definition of small processing agents, differentiated obligations, procedural flexibilizations, and which core duties remain.
+- **Covers**: Definition of small processing agents, differentiated obligations, procedural flexibilizations, differentiated deadlines (Arts. 14–15), and which core duties remain.
 - **When to consult**: When the organization may qualify as a small processing agent.
 - **Do not assume**: That small-agent status removes core LGPD principles, basic transparency duties, security expectations, or data subject rights.
 

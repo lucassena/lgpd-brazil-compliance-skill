@@ -103,19 +103,24 @@ Always cite the underlying official Brazilian source (LGPD article or ANPD instr
 
 ## 5. Data Subject Rights (`Titular`)
 
-**What to check** (LGPD Art. 18)
+**What to check** (LGPD Arts. 18–19)
 
 - Practical channel to request rights under LGPD Art. 18 and related paragraphs: confirmation of processing (I); access (II); correction (III); anonymization, blocking, or deletion of unnecessary, excessive, or non-compliant data (IV); portability (V); deletion of consent-based data (VI); information about sharing with third parties (VII); information about the option not to consent and the consequences of refusal (VIII); revocation of consent (IX); petition to ANPD (§1º); opposition to consent-exempt processing when there is LGPD non-compliance (§2º).
 - Visibility and practicality of the workflow; no unreasonable friction.
+- Whether response times meet the applicable deadline, which depends on the right requested:
+  - **Confirmation of processing and access** (LGPD Art. 19): **immediately** in simplified format (I), or within **15 days** of the request for a clear and complete statement indicating the origin of the data, the absence of any record (when that is the case), the criteria used, and the purpose of processing (II).
+  - **Small processing agents** that qualify under Resolução CD/ANPD nº 2/2022: up to **15 days** for the simplified format (Art. 15) and **double the deadline (30 days)** for the complete statement (Art. 14, III).
+  - **Other Art. 18 rights** (e.g., correction, deletion, portability): LGPD sets no fixed number of days. The controller must act immediately or, if it cannot, reply stating the factual or legal reasons (Art. 18, §4º). Specific deadlines are left to regulation (Art. 18, §5º), which ANPD had not issued as of December 2026 — verify the current status before finalizing a finding.
 
 **Strong evidence**: Self-service controls plus a clearly identified contact channel; documented intake and response process.
-**Weak evidence**: Only an email address with no SLA or process; rights enumerated only in the policy.
+**Weak evidence**: Only an email address with no SLA or process; rights enumerated only in the policy; a stated response time for access that exceeds the applicable deadline above.
 **Missing evidence**: No channel at all.
 
 **False assumptions to avoid**
 
 - That deletion must always be absolute. Lawful retention exceptions exist (e.g., legal obligations, regulatory record-keeping).
 - That portability applies to all data.
+- That the 15-day deadline in Art. 19 applies to every right. It covers confirmation of processing and access only.
 
 ---
 
@@ -175,7 +180,7 @@ Always cite the underlying official Brazilian source (LGPD article or ANPD instr
 - Clarity of `controlador` vs `operador` responsibilities in the flow.
 
 **Strong evidence**: Documented incident plan referencing ANPD criteria; defined roles; templated communications.
-**Weak evidence**: Generic IT incident plan with no LGPD-specific path.
+**Weak evidence**: Generic IT incident plan with no LGPD-specific path; or a plan that sets a deadline for ANPD but none for `titulares`.
 **Missing evidence**: No plan; or the plan ignores `titular` communication.
 
 **False assumptions to avoid**
@@ -202,16 +207,20 @@ Always cite the underlying official Brazilian source (LGPD article or ANPD instr
 - **Phase 2 — Complementary notification to ANPD**: Within **20 business days from the
   date of the Phase 1 communication**, if complete information was not available at the
   time of the preliminary notification; must include justification for the delay.
-- **Titular communication**: Required when the reportability threshold is met; must use
-  plain language via communication channels normally used by the controller. If individual
-  notification is not possible, wide public disclosure (website, app, social media,
-  support channels) is required for a minimum of **3 months**.
+- **Titular communication**: Required when the reportability threshold is met, within
+  **3 business days** from the moment the controlador became aware that the incident
+  affected personal data (Art. 9) — the same starting point as Phase 1, not a later step
+  that follows the ANPD notification. Must use plain language via communication channels
+  normally used by the controller. If individual notification is not possible, wide public
+  disclosure (website, app, social media, support channels) is required within the same
+  deadline and for a minimum of **3 months** (Art. 9, §3º).
 - **Record-keeping**: Even when the threshold is **not** met and notification is not
   required, the controlador must retain incident records for **at least 5 years**.
 - **Controlador responsibility**: The controlador must notify. Operadores must promptly
   inform the controlador so it can meet its deadlines.
 - **Small processing agents** (agentes de pequeno porte per Resolução CD/ANPD nº 2/2022):
-  all deadlines are counted **in double** — 6 business days for Phase 1, 40 for Phase 2.
+  these deadlines are counted **in double** — 6 business days for Phase 1, 40 for Phase 2,
+  and 6 for titular communication (Resolução nº 15/2024, Art. 6, §8º, and Art. 9, §6º).
 
 > ⚠️ Always verify current Resolução nº 15 text on the ANPD site before finalizing a
 > finding on incident response.
@@ -296,6 +305,10 @@ Always cite the underlying official Brazilian source (LGPD article or ANPD instr
 **What to check** (LGPD Arts. 33–36; ANPD Resolução nº 19/2024; ANPD Resolução nº 32/2026)
 
 - Whether personal data is transferred to, or accessed from, outside Brazil — directly or via vendors, cloud providers, analytics, support tools, subprocessors, or operational access.
+- Whether each cross-border flow is a transfer at all. A transfer occurs when one processing agent (`exportador`) sends, shares, or gives access to personal data to another agent abroad (`importador`) (Resolução nº 19/2024, Arts. 3 and 5).
+  - **Direct collection from the `titular` by an agent located abroad is "international collection" (`coleta internacional`), not an international transfer** (Resolução nº 19/2024, Art. 3, V, and Art. 6). Do not require an Art. 33 mechanism, such as SCCs, for that collection.
+  - LGPD still applies to that collection when any Art. 3 trigger is met (Resolução nº 19/2024, Art. 6, sole paragraph). Assess the other review areas normally.
+  - The rule covers only the collection itself. Assess later sharing with another agent (vendor, subprocessor, group company) as a separate flow. If the available evidence does not show who collects the data or who receives it, use `unclear`, not `non-compliant`.
 - For each identified transfer destination, whether one of the following mechanisms applies:
   - **Adequacy** (LGPD Art. 33, I): the destination country or international body has been recognized by ANPD as providing adequate protection. **EU/EEA countries (including Iceland, Liechtenstein, Norway) and EU institutions are recognized as adequate under Resolução CD/ANPD nº 32/2026** — transfers to these destinations may rely on adequacy without additional mechanisms. Verify scope exclusions (public security, national defense, state security, criminal investigation).
   - **Adequate guarantees** (LGPD Art. 33, II): instruments regulated by ANPD (Resolução nº 19/2024) — including specific contractual clauses for a particular transfer (Art. 33, II, a), standard contractual clauses / cláusulas-padrão (Art. 33, II, b), binding corporate rules / normas corporativas globais (Art. 33, II, c), and seals, certifications, or codes of conduct (Art. 33, II, d). **The 12-month grace period for transitioning to Resolução nº 19/2024 SCCs ended August 23, 2025 — SCCs are now mandatory for all ongoing transfers relying on Art. 33, II, b.**
@@ -310,6 +323,7 @@ Always cite the underlying official Brazilian source (LGPD article or ANPD instr
 **False assumptions to avoid**
 
 - That GDPR SCCs automatically satisfy LGPD international transfer rules — ANPD SCCs (Resolução nº 19/2024) are the Brazilian instrument.
+- That a foreign company needs SCCs or another transfer mechanism merely because it collects data directly from users in Brazil — that is international collection, not a transfer (Resolução nº 19/2024, Art. 6). Nor does international collection remove the processing from LGPD.
 - That hosting in Brazil eliminates international transfer risk if support staff or subprocessors are abroad.
 - That all EU/EEA transfers require SCCs or specific guarantees — Resolução CD/ANPD nº 32/2026 grants adequacy for most transfers to EU/EEA, but verify scope exclusions.
 - That the EU adequacy decision extends to non-EEA destinations or removes other LGPD obligations on the Brazilian controller.

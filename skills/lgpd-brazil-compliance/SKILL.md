@@ -4,7 +4,7 @@ description: 'Review whether a product, service, codebase, privacy flow, or priv
 license: CC-BY-4.0
 metadata:
   author: Lucas Martins (https://github.com/lucassena)
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # LGPD (Brazil) Compliance Review

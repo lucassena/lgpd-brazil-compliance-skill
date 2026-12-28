@@ -54,6 +54,7 @@ Hard-stop these errors:
 - **Assuming legitimate interest is a valid basis for sensitive personal data** without an official Brazilian source clearly supporting it. LGPD Art. 11 has its own list.
 - **Assuming small-agent status removes core LGPD principles**, transparency duties, security expectations, or data subject rights.
 - **Inventing deadlines, duties, or mandatory controls** that are not clearly supported by official Brazilian sources.
+- **Treating direct collection by a foreign company as an international transfer.** Resolução CD/ANPD nº 19/2024, Art. 6, excludes it, so no transfer mechanism is required for the collection itself. LGPD still applies when an Art. 3 trigger is met.
 - **Merging ECA Digital, CDC, Marco Civil, sector regulation, or employment law duties into LGPD findings** without an official Brazilian source linking them.
 - **Treating a RIPD as automatically mandatory** for every application. It is risk-based and context-dependent.
 - **Treating ISO/SOC certifications by themselves as satisfying LGPD security duties.**
